@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+*.pem
+*.key
+
+# Databases and runtime data
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploads and generated media
+uploads/
+backend/uploads/
+frontend/public/surveillance/
+frontend/dist/
+processed/
+
+# Logs and caches
+logs/
+*.log
+wandb/
+*.tfevents.*
+
+# Training outputs and datasets
+experiments/*/runs/
+experiments/weapon_detection/yolov8n.pt
+backend/yolov8n.pt
+yolov8n.pt
+test_phase5_video.mp4
+datasets/*
+!datasets/README.md
+!datasets/weapon_detection/
+datasets/weapon_detection/*
+!datasets/weapon_detection/README.md
+!datasets/weapon_detection/data.yaml
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
